@@ -1,0 +1,28 @@
+.div {
+    text-align: center;
+}
+.console {
+  font-family: "Share Tech Mono", monospace;
+  font-weight: 1000;
+  font-style: normal;
+}
+
+.fruit {
+  font-family: "Fruktur", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+.bold {
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.boton {
+    border-radius: 10%;
+    background-color: #ffff;
+}
+
+.body {
+    background-color: #f6f8bc;
+}
